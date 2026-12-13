@@ -36,13 +36,14 @@ Run inside `nix develop` from the repository root:
 mkdir src/03-functions
 cd src/03-functions
 lake init Functions
+rm -rf .github .gitignore
 printf 'include ../../project.mk\n' > Makefile
 lake update
 cd ../..
 make check
 ```
 
-For `make run`, name the executable `demo` in the generated Lake configuration. Add a README explaining the topic, exercises, and editor behavior to check. The root build automatically discovers the new Lake configuration. Keep toolchains aligned with the locked Nix Lean version; commit the generated manifest and source files.
+For `make run`, rename the executable to `demo` in both `[[lean_exe]]` and `defaultTargets` in the generated `lakefile.toml`, and list the library too (`defaultTargets = ["Functions", "demo"]`). Add a README explaining the topic, exercises, and editor behavior to check. The root build automatically discovers the new Lake configuration. Keep toolchains aligned with the locked Nix Lean version; commit the generated manifest and source files.
 
 ## References
 
