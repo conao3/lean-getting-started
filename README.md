@@ -1,4 +1,4 @@
-# Lean getting started
+# getting-started
 
 Learn Lean 4 through small, independent Lake projects while developing [leaner-ts-mode](https://github.com/conao3/leaner-ts-mode.el).
 
